@@ -1,0 +1,128 @@
+.page {
+  min-height: 100vh;
+  background-color: #001937;
+  color: #ffffff;
+}
+
+.searchBarContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.searchBar {
+  width: 100%;
+  max-width: 250px;
+  height: 34px;
+  background-color: #00405d;
+  border: 2px solid #6a96c6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  gap: 0.5rem;
+  margin-top: 5.5rem;
+}
+
+.searchBar input {
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+  font-size: 1.4rem;
+}
+
+.welcomeContainer {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.welcomeText {
+  color: #00a2ff;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+section {
+  padding: 1rem 0;
+}
+
+.sectionTitle {
+  font-size: 2.2rem;
+  /* margin: 2rem 0 1rem; */
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+.movieGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.movieCard {
+  background-color: #00405d;
+  border-radius: 10px;
+  padding: 10px;
+  position: relative;
+}
+
+.poster {
+  height: 160px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.rating {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 4px 6px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+/*TABLET*/
+@media (min-width: 768px) {
+  .page {
+    padding: 2rem;
+  }
+
+  .searchBar {
+    max-width: 400px;
+    height: 42px;
+  }
+
+  .welcomeText {
+    font-size: 2.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .movieGrid {
+    gap: 16px;
+  }
+}
+
+/*DESKTOP*/
+@media (min-width: 1024px) {
+  .page {
+    padding: 3rem;
+  }
+
+  .searchBar {
+    max-width: 720px;
+  }
+
+  .welcomeText {
+    font-size: 5rem;
+  }
+
+  .movieGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

@@ -1,0 +1,156 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #001937;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+.container {
+  min-height: 150vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container form {
+  width: 420px;                
+  padding: 40px 36px;
+  border-radius: 14px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+
+form .title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #00b3ff;
+  margin-bottom: 32px;
+}
+
+
+.inputBox {
+  width: 100%;
+  height: 56px;                 
+  background-color: #00405d;
+  border-radius: 10px;
+  border: 2px solid #6a96c6;
+  display: flex;
+  align-items: baseline;         
+  padding: 0 16px;
+  margin-bottom: 2.5rem;
+}
+
+
+.inputBox input {
+  width: 100%;
+  height: 100%;               
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: normal;        
+}
+
+form p {
+  color: #8fbce8;
+  font-size: 2rem;
+  margin: 14px 0;
+}
+
+.container button{
+  width: 180px;
+}
+
+form button {
+  width: 100%;
+  height: 5.2rem;
+  margin-top: 1.8rem;
+  background-color: #00b3ff;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  font-size: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #0095d6;
+}
+
+.text {
+  margin-top: 22px;
+  font-size: 1.6rem;
+  color: #d0e7ff;
+}
+
+.login {
+  color: #00b3ff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login:hover {
+  text-decoration: underline;
+}
+@media (max-width: 1024px) {
+  form .title {
+    font-size: 3.2rem;
+  }
+
+  .container form {
+    padding: 3.5rem 3rem;
+  }
+  form .text {
+    font-size: 1rem;
+  }
+  .container button{
+    font-size: 1.7rem;
+    height: 4.5rem;
+    width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    align-items: flex-start;
+    padding-top: 6rem;
+  }
+
+  .container form {
+    padding: 2rem 2rem;
+  }
+
+  form .title {
+    font-size: 3rem;
+  }
+
+  .inputBox {
+    height: 4.5rem;
+    width: 90%;
+  }
+
+  .inputBox input {
+    font-size: 1.5rem;
+  }
+
+  .container button {
+    font-size: 1.5rem;
+    height: 4.2rem;
+    width: 100px;
+  }
+}

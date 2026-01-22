@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #001937;
+}
+
+#root {
+  min-height: 100%;
+  background-color: #001937;
+}
+
+.page {
+  min-height: 100%;
+  background-color: #001937;
+}
+
+.innerContainer {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 3rem;
+  width: 100%;
+}
+
+
+.profileContainer {
+  width: 55rem;
+  background-color: #002757;
+  border-radius: 2rem;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 9.5rem;
+}
+
+.profileContainer h1 {
+  font-size: 6rem;
+}
+
+.profileContainer p {
+  font-size: 2.5rem;
+  opacity: 0.85;
+}
+
+.logoutBtn {
+  margin-top: 3rem;
+  padding: 1.2rem;
+  width: 200px;
+  font-size: 2rem;
+  font-weight: bold;
+  background-color: #00bff3;
+  color: #ffffff;
+  border: none;
+  border-radius: 1.2rem;
+  cursor: pointer;
+}
+
+.logoutBtn:hover {
+  background-color: #009fd0;
+}
+
+.sectionsContainer {
+  width: 55rem;
+  height: 80rem;
+  background-color: #002757;
+  border-radius: 2rem;
+  padding: 2rem;
+  overflow-y: auto;
+  margin-top: 9.5rem;
+}
+
+.sectionsContainer h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.sectionsContainer::-webkit-scrollbar {
+  display: none;
+}
+
+
+@media (max-width: 1024px) {
+
+  .innerContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profileContainer,
+  .sectionsContainer {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .sectionsContainer {
+    height: auto;
+    max-height: 70vh;
+    margin-top: 2rem;
+  }
+
+  .profileContainer h1 {
+    font-size: 4rem;
+  }
+
+  .profileContainer p {
+    font-size: 2rem;
+  }
+
+  .logoutBtn {
+    width: 100%;
+  }
+}

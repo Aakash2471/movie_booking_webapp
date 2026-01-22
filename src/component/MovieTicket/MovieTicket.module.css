@@ -1,0 +1,59 @@
+.section {
+  width: 100%;
+}
+
+.empty {
+  color: #cfd8dc;
+  font-size: 1.6rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.details {
+  width: 100%;
+  background: #ffffffbf;
+  padding: 2rem;
+  border-radius: 1.2rem;
+  margin-bottom: 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.details img {
+  width: 14rem;
+  border-radius: 1.6rem;
+}
+
+.details p {
+  margin: 0.6rem 0;
+  font-size: 1.5rem;
+  color: #001937;
+}
+
+.price {
+  margin-top: 1rem;
+  font-size: 1.7rem;
+  color: #006fa6;
+  font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+
+  .details {
+    align-items: center;
+    text-align: center;
+  }
+
+  .details img {
+    width: 40%;
+    max-width: 150px;
+    margin-top: 1.5rem;
+  }
+
+  .details p {
+    font-size: 1rem;
+  }
+}

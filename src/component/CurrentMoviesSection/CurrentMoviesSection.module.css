@@ -1,0 +1,119 @@
+/* ---------------- GRID ---------------- */
+/* Mobile: exactly 2 cards per row */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 0.5rem;
+}
+
+/* ---------------- CARD ---------------- */
+.movieCard {
+  position: relative;
+  width: 100%;
+  max-width: 170px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.movieCard img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------------- OVERLAY ---------------- */
+/* Always visible on mobile */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.362);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0.6rem;
+}
+
+/* Text */
+.overlay h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2px;
+  color: #00b3ff;
+}
+
+.overlay p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Rating */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  font-size: 1.2rem;
+}
+
+/* ---------------- TABLET ---------------- */
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 5rem;
+  }
+
+  .movieCard {
+    max-width: 220px;
+  }
+
+  /* Hover overlay only on larger screens */
+  .overlay {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .movieCard:hover .overlay {
+    opacity: 1;
+  }
+
+  .overlay h3 {
+    font-size: 1.1rem;
+  }
+
+  .overlay p {
+    font-size: 0.9rem;
+  }
+
+  .rating {
+    font-size: 1rem;
+  }
+}
+
+/* ---------------- DESKTOP ---------------- */
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 8rem;
+  }
+
+  .movieCard {
+    max-width: 260px;
+  }
+
+  .overlay h3 {
+    font-size: 3rem;
+  }
+
+  .overlay p {
+    font-size: 2rem;
+  }
+
+  .rating {
+    font-size: 2.5rem;
+  }
+}
